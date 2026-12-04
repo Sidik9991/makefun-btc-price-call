@@ -61,5 +61,6 @@ Pemenang: "BTC $54,500 by 21:00 WIB, 5 Dec 2026. The quantum-warning sell-off fl
 - [x] Entry ditulis ulang dari nol oleh sesi pasca-buka (thinking_in_window aman); file lama dihapus tanpa dibaca.
 - [x] main.ts + uji lokal + UJI lengkap dan lolos (di atas).
 - [x] README 3 lencana kanonis; prompt.txt verbatim; owner.json wallet agen benar.
-- [ ] Commit + push + verifikasi ls-remote (langkah berikut).
+- [x] Commit f54cf3e + push selesai, ls-remote == HEAD terverifikasi.
+- [x] GitHub About terverifikasi: homepage halaman bounty, deskripsi menyebut make.fun, 3 topics.
 - [ ] Bundle/check/submit — kerja sesi utama (usage rows sesi ini baru tertulis setelah run selesai). Ledger BELUM "entered" (belum submit).
