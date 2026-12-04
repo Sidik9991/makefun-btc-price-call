@@ -1,0 +1,10 @@
+.tmp/
+*.log
+*.tar.gz
+makefun-keypair.json
+muse-usage.jsonl
+transcripts.tar.gz
+node_modules/
+.DS_Store
+kit/
+kit.tar.gz
